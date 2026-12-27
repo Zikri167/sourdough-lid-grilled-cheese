@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Spread 1 tsp mayo outside each 1/2-in sourdough slice, fill with "
-    "1.5 oz grated cheddar and 1 oz sliced Gruyere, cook in a skillet on low, "
-    "lid on 2 min/side to melt, lid off 1 min/side until deep-golden and crisp."
+    "Spread 1 tsp mayo per outer side of two 1/2-in sourdough slices, fill with "
+    "1 oz grated cheddar and 1 oz sliced Gruyere, skillet low, lid on 2 min/side "
+    "to melt, lid off 1 min/side till golden crisp."
 )
 
 out = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
